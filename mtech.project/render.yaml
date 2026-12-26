@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: ai-it-helpdesk
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    disk:
+      name: helpdesk-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HELPDESK_ENVIRONMENT
+        value: production
+      - key: HELPDESK_DATABASE_PATH
+        value: /var/data/helpdesk.sqlite3
+      - key: HELPDESK_BASIC_AUTH_USER
+        sync: false
+      - key: HELPDESK_BASIC_AUTH_PASSWORD
+        sync: false
+      - key: HELPDESK_CRITICAL_EMAIL
+        value: shaikmohammedshahid@amityonline.com
