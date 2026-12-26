@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Helpdesk AI | IT Support</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="Helpdesk AI home">
+        <span class="brand-mark">H</span>
+        <span>helpdesk<span class="brand-light">.ai</span></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active" id="chatTab" type="button" aria-pressed="true"><span>◉</span> AI Support</button>
+      <button class="nav-item" id="ticketsTab" type="button" aria-pressed="false"><span>▤</span> Ticket overview</button>
+      <div class="side-note">
+        <span class="status-dot"></span>
+        <span><strong>Support assistant</strong><small>Local demo environment</small></span>
+      </div>
+      <p class="sidebar-foot">IT SUPPORT · DEMO</p>
+    </aside>
+
+    <section class="main-panel">
+      <header class="topbar">
+        <div><span class="eyebrow">IT SERVICE DESK</span><h1 id="pageTitle">AI Support Assistant</h1></div>
+        <span class="secure-badge"><span class="status-dot"></span> Demo workspace</span>
+      </header>
+
+      <section id="chatView" class="chat-view" aria-label="Support chat">
+        <div class="chat-intro">
+          <div class="assistant-avatar">H</div>
+          <div><div class="intro-kicker">YOUR IT SUPPORT ASSISTANT</div><h2>How can I help today?</h2>
+          <p>Describe your issue in your own words. I can suggest troubleshooting steps or log a support ticket.</p></div>
+        </div>
+
+        <div class="quick-label">COMMON REQUESTS</div>
+        <div class="quick-actions">
+          <button type="button" data-prompt="I can't connect to the office Wi-Fi">◌ <span>Wi-Fi issue</span></button>
+          <button type="button" data-prompt="I forgot my work password">⌑ <span>Password help</span></button>
+          <button type="button" data-prompt="My computer is running slowly">◫ <span>Slow computer</span></button>
+          <button type="button" data-prompt="I can't connect to the company VPN">⌁ <span>VPN support</span></button>
+        </div>
+
+        <div id="messages" class="messages" aria-live="polite">
+          <article class="message bot-message">
+            <div class="message-avatar">H</div>
+            <div class="bubble-wrap"><span class="speaker">HELPDESK AI <time>NOW</time></span>
+              <div class="bubble">Hi! I’m your IT support assistant. Tell me what’s going wrong, and I’ll suggest a few steps to try. If you still need help, I can create a ticket.</div>
+            </div>
+          </article>
+        </div>
+
+        <section id="activeTicketActions" class="active-ticket-actions hidden" aria-label="Current ticket actions">
+          <div id="activeTicketLabel" class="active-ticket-label"></div>
+          <div class="active-ticket-buttons">
+            <button id="confirmResolvedButton" type="button">Yes, resolved</button>
+            <button id="stillUnresolvedButton" type="button">Still not resolved</button>
+            <button id="escalateTicketButton" type="button">Escalate to human</button>
+            <button id="closeTicketButton" type="button">Close resolved ticket</button>
+          </div>
+        </section>
+
+        <div class="composer-area">
+          <div class="composer">
+            <textarea id="messageInput" rows="1" maxlength="1000" placeholder="Describe your IT issue..." aria-label="Describe your IT issue"></textarea>
+            <button id="sendButton" class="send-button" type="button" aria-label="Send message">↑</button>
+          </div>
+          <div class="composer-footer">
+            <span>AI suggestions may need verification. <strong>Never share passwords or verification codes.</strong></span>
+            <div class="composer-actions">
+              <label class="user-id-label" for="userIdInput">User ID
+                <input id="userIdInput" type="text" maxlength="80" value="demo-user" autocomplete="off">
+              </label>
+              <button id="clearChatButton" class="clear-chat-button" type="button">Clear chat</button>
+              <button id="createTicketButton" class="ticket-button" type="button">＋ Create ticket</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ticketsView" class="tickets-view hidden" aria-label="Ticket overview">
+        <div class="dashboard-summary">
+          <button id="messagesCard" class="stat-card stat-card-button" type="button" aria-pressed="false">
+            <span>RECORDED MESSAGES</span><strong id="messageCount">0</strong><small>Click to view recent messages</small>
+          </button>
+          <button id="ticketsCard" class="stat-card stat-card-button selected" type="button" aria-pressed="true">
+            <span>SUPPORT TICKETS</span><strong id="ticketCount">0</strong><small>Click to view recent tickets</small>
+          </button>
+          <button id="criticalTicketsCard" class="stat-card stat-card-button" type="button" aria-pressed="false">
+            <span>CRITICAL TICKETS</span><strong id="criticalCount">0</strong><small>Click to view critical tickets</small>
+          </button>
+        </div>
+        <div class="ticket-list-card">
+          <div class="ticket-list-heading"><div><span id="dashboardPanelLabel" class="eyebrow">SERVICE REQUESTS</span><h2 id="dashboardListTitle">Recent tickets</h2></div><button id="refreshTickets" class="refresh-button" type="button">↻ Refresh</button></div>
+          <div id="ticketList" class="ticket-list"><div class="empty-state">Loading tickets…</div></div>
+          <div id="activityList" class="activity-list hidden"><div class="empty-state">Select Recorded Messages to view recent activity.</div></div>
+        </div>
+      </section>
+      <footer class="app-footer"><span>AI HELPDESK · LOCAL ACADEMIC DEMO</span><span>Responses are guidance, not a substitute for IT policy.</span></footer>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

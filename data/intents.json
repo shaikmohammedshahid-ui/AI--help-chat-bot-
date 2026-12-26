@@ -1,0 +1,173 @@
+{
+  "intents": [
+    {
+      "name": "password_reset",
+      "examples": [
+        "I forgot my work password",
+        "How can I reset my password?",
+        "I need to change my login password",
+        "My password has expired",
+        "I cannot remember the password for my account",
+        "Where do I go to update my company password?",
+        "Help me recover access after forgetting my password",
+        "I want to set a new password for my work account"
+      ]
+    },
+    {
+      "name": "wifi_connectivity",
+      "examples": [
+        "My laptop cannot connect to Wi-Fi",
+        "The office internet is not working",
+        "I keep losing my wireless connection",
+        "I have no internet access on my computer",
+        "Wi-Fi says connected but websites will not load",
+        "How do I troubleshoot a slow network connection?",
+        "My computer will not join the office network",
+        "The network connection keeps dropping"
+      ]
+    },
+    {
+      "name": "network_connectivity",
+      "examples": [
+        "I have no internet on my work computer",
+        "The office network is unavailable",
+        "My ethernet connection is not working",
+        "I cannot access internal company websites",
+        "The wired network connection keeps disconnecting",
+        "Is there a network outage in the office?",
+        "My computer says it has no network access",
+        "The internet is down for my workstation"
+      ]
+    },
+    {
+      "name": "computer_performance",
+      "examples": [
+        "My computer is running very slowly",
+        "The laptop takes a long time to start",
+        "Applications keep freezing on my PC",
+        "My computer has become unusually sluggish",
+        "The system is slow when I open programs",
+        "My laptop keeps hanging during work",
+        "How can I fix poor computer performance?",
+        "The computer is lagging and not responding"
+      ]
+    },
+    {
+      "name": "software_installation",
+      "examples": [
+        "I need a new application installed",
+        "Can IT install software on my laptop?",
+        "Please help me request a software installation",
+        "I need access to a business application",
+        "How do I get an approved program installed?",
+        "The software I need is not on my computer",
+        "I would like to install a tool for my job",
+        "Can you help me get licensed software?"
+      ]
+    },
+    {
+      "name": "email_support",
+      "examples": [
+        "I cannot sign in to my work email",
+        "My email is not syncing on my phone",
+        "Outlook keeps asking for my password",
+        "I cannot send or receive messages",
+        "Help me configure my company email",
+        "My mailbox is not loading",
+        "Email login is failing on my laptop",
+        "I am having trouble setting up work mail"
+      ]
+    },
+    {
+      "name": "printer_support",
+      "examples": [
+        "My computer cannot find the office printer",
+        "The printer is offline",
+        "I cannot print a document",
+        "The printer is connected but nothing comes out",
+        "How do I connect to the network printer?",
+        "My print job is stuck in the queue",
+        "The printer is not responding from my laptop",
+        "Please help troubleshoot a printing problem"
+      ]
+    },
+    {
+      "name": "vpn_support",
+      "examples": [
+        "I cannot connect to the company VPN",
+        "The VPN disconnects as soon as I connect",
+        "I need help with remote access",
+        "VPN says authentication failed",
+        "I cannot reach work resources from home",
+        "The VPN client will not start",
+        "My remote connection to the office is failing",
+        "How can I troubleshoot the work VPN?"
+      ]
+    },
+    {
+      "name": "account_lockout",
+      "examples": [
+        "My account is locked",
+        "I am locked out of my work login",
+        "The sign-in page says my account is disabled",
+        "I entered the wrong password too many times",
+        "I cannot access my account because it is locked",
+        "Please help unlock my company account",
+        "My login has been blocked",
+        "The system says I need an administrator to unlock me"
+      ]
+    },
+    {
+      "name": "hardware_issue",
+      "examples": [
+        "My laptop screen is flickering",
+        "The keyboard on my computer has stopped working",
+        "My headset microphone is broken",
+        "The computer will not turn on",
+        "My monitor has no picture",
+        "A USB port on my laptop is not working",
+        "The laptop battery is not charging",
+        "I have a hardware problem with my workstation"
+      ]
+    },
+    {
+      "name": "create_ticket",
+      "examples": [
+        "Please create an IT support ticket",
+        "I need to open a helpdesk request",
+        "Can you log this issue for IT?",
+        "I would like to submit a support ticket",
+        "Please raise a service request for me",
+        "Can I get a ticket number for this problem?",
+        "I need this problem tracked by the support team",
+        "Open a helpdesk case for my issue"
+      ]
+    },
+    {
+      "name": "human_escalation",
+      "examples": [
+        "I want to speak with a person",
+        "Please connect me to a human support agent",
+        "Can I talk to the IT helpdesk?",
+        "I need a live support representative",
+        "Escalate this issue to a technician",
+        "I would rather speak to someone from IT",
+        "Please transfer me to a support specialist",
+        "I need human assistance with this problem"
+      ]
+    },
+    {
+      "name": "greeting",
+      "examples": [
+        "Hello",
+        "Hi there",
+        "Good morning",
+        "Hey helpdesk",
+        "Good afternoon",
+        "Hello, can you help me?",
+        "Hi, I have a question",
+        "Good evening"
+      ]
+    }
+  ]
+}
